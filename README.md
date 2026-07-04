@@ -1,2 +1,1 @@
-# sqlirel
-SQLite Relational
+# onnimo2
